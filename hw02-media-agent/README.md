@@ -52,7 +52,7 @@ Run folder: [`results/20261213-h100-spot/`](results/20261213-h100-spot/), with s
 
 | # | Question | Answer | Evidence |
 |---|---|---|---|
-| 1 | Tool calls with an Endpoint | TODO | [`q1-endpoint/`](results/20261213-h100-spot/q1-endpoint/): the keyframe and its prompt |
+| 1 | Tool calls with an Endpoint | 3 | `start_endpoint`, `generate_image`, `stop_endpoint`. [`q1-endpoint/`](results/20261213-h100-spot/q1-endpoint/): the keyframe and its prompt |
 | 2 | Images from a Job | 4 | [`q2-q3-job/`](results/20261213-h100-spot/q2-q3-job/): 4 images, the request with 4 prompts |
 | 3 | Cost per image with a Job | $0.03 | [`job.json`](results/20261213-h100-spot/q2-q3-job/job.json): 198.8 s × $2.07/h ÷ 4 = $0.0286 |
 | 4 | Judging with a shorter brief | 2 | [`q4-judge-short-brief.html`](results/20261213-h100-spot/q4-judge-short-brief.html) |

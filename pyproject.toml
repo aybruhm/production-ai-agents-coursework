@@ -6,7 +6,6 @@ requires-python = ">=3.12"
 dependencies = []
 
 [project.optional-dependencies]
-# Only for running a model in-process on a GPU (JupyterLab / DevLab). Pins match the course repo.
 gpu = [
     "torch==2.13.0",
     "torchvision==0.28.0",
@@ -17,13 +16,25 @@ gpu = [
     "protobuf>=5,<8",
 ]
 dev = ["pytest>=8.0,<9", "ruff>=0.4,<1"]
+hw02 = [
+    "jupyter>=1.1.1",
+    "nebius-serverless>=0.2.1,<0.3",
+    "openinference-instrumentation-pydantic-ai>=0.1.43",
+    "openinference-semantic-conventions>=0.1.48",
+    "opentelemetry-exporter-otlp-proto-http>=1.45.3",
+    "opentelemetry-sdk>=1.45.3",
+    "pillow>=13.0.0",
+    "pydantic-ai>=2.81.0",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+]
 
 [tool.uv]
 package = false
 
 [tool.pytest.ini_options]
-testpaths = ["hw01-gpu-media-worker/tests"]
-pythonpath = ["hw01-gpu-media-worker"]
+testpaths = ["hw01-gpu-media-worker/tests", "hw02-media-agent/tests"]
+pythonpath = ["hw01-gpu-media-worker", "hw02-media-agent"]
 
 [tool.ruff]
 line-length = 100
@@ -33,4 +44,4 @@ target-version = "py312"
 select = ["E", "F", "I", "UP", "B"]
 
 [tool.ruff.lint.isort]
-known-first-party = ["backends", "costs", "generate"]
+known-first-party = ["backends", "costs", "generate", "media_agent"]

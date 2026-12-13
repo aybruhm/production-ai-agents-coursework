@@ -17,7 +17,6 @@ gpu = [
 ]
 dev = ["pytest>=8.0,<9", "ruff>=0.4,<1"]
 hw02 = [
-    "jupyter>=1.1.1",
     "nebius-serverless>=0.2.1,<0.3",
     "openinference-instrumentation-pydantic-ai>=0.1.43",
     "openinference-semantic-conventions>=0.1.48",

@@ -16,7 +16,7 @@ The capstone itself lives in its own repository.
 ```bash
 uv sync --extra dev            # laptop: Endpoint client, cost calculator, tests
 uv sync --extra gpu --extra dev  # GPU machine (JupyterLab / DevLab) only
-uv sync --extra hw02 --extra dev # HW2: PydanticAI agent, nebius-serverless, Jupyter
+uv sync --extra hw02 --extra dev # HW2: PydanticAI agent, nebius-serverless, tracing
 uv run pytest
 ```
 

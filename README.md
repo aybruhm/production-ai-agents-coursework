@@ -35,6 +35,20 @@ production-ai-agents-coursework/
 │   │   └── assets/           # the 10 outputs (or a sample if large)
 │   └── .env.example
 ├── hw02-media-agent/
+│   ├── README.md
+│   ├── media_agent/          # python -m media_agent <command>
+│   │   ├── __main__.py       # endpoint, job, judge, judge-models, loop, cleanup
+│   │   ├── agent/            # Endpoint agent, Job agent, image judge, review loop
+│   │   ├── core/             # settings, card ideas and briefs, the Review model
+│   │   ├── llm/              # Token Factory models, tool-call printer
+│   │   ├── services/         # Sana client, Nebius cleanup, bucket copies
+│   │   └── utils/            # HTML galleries
+│   ├── worker/
+│   │   └── keyframe_job.py   # runs inside the Job: Sana loaded once, one image per prompt
+│   ├── fixtures/             # Module 1 images and a clip for the judge and the replay
+│   ├── tests/
+│   ├── results/              # the submitted runs, per question
+│   └── .env.example
 ├── hw03-factory-scale/
 └── capstone-proposal.md
 ```

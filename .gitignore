@@ -224,3 +224,4 @@ __marimo__/
 
 # Scratch runs. Copy the run you submit into hwNN-*/results/<run_id>/ to commit it.
 runs/
+hw02-media-agent/out/

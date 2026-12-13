@@ -1,0 +1,13 @@
+{
+  "job": "agent-images-20261213-135923-1",
+  "state": "COMPLETED",
+  "created_at": "2026-12-13T13:59:28.764810Z",
+  "started_at": "2026-12-13T14:01:44.687764Z",
+  "finished_at": "2026-12-13T14:02:47.588314Z",
+  "seconds_create_to_finish": 198.8,
+  "price_usd_per_hour": 2.07,
+  "images": 4,
+  "job_cost_usd": 0.1143,
+  "cost_per_image_usd": 0.0286,
+  "source": "nebius ai job list"
+}

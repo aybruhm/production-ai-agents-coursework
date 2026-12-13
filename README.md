@@ -5,7 +5,7 @@ My homework and capstone proposal for the 2026 cohort of [Production AI Agents f
 | Homework | Module | Status | Result |
 |---|---|---|---|
 | [HW1: GPU Media Worker](hw01-gpu-media-worker/) | 1. Consistent Media Generation on Serverless GPUs | Done | Median `t_gen`: 3.184 s, cost per asset at N=1000: $0.000767, breakeven: 0 assets (never) |
-| [HW2: Media Agent](hw02-media-agent/) | 2. Multi-Agent Media Workflows | In progress | |
+| [HW2: Media Agent](hw02-media-agent/) | 2. Multi-Agent Media Workflows | Done | Cost per image from a Job: $0.0286 (4 images, spot H100), judge matched the reference 15/15 |
 | HW3: Factory Scale Challenge | 3. Batch Media Generation at Scale | Not started | |
 | Capstone proposal | 1 | Not started | |
 
